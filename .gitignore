@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+audit_log.json
+content_store.json
+evidence_audit_log.json
+evidence_content_store.json
+*.db
+.pytest_cache/
